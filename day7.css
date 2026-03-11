@@ -1,0 +1,52 @@
+body{
+font-family: Arial;
+background:coral;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:yellow;
+padding:30px;
+border-radius:8px;
+width:300px;
+}
+
+input{
+width:100%;
+padding:8px;
+margin:5px 0 10px;
+color: black;
+}
+
+button{
+padding:8px 10px;
+cursor:pointer;
+}
+
+small{
+color:red;
+font-size:12px;
+}
+
+.passwordBox{
+display:flex;
+}
+
+.passwordBox input{
+flex:1;
+}
+
+.strength{
+height:6px;
+background:#ddd;
+margin-bottom:10px;
+}
+
+#strengthBar{
+height:6px;
+width:0%;
+background:red;
+}

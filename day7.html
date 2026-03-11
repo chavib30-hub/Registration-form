@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="day7.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Registration Form</h2>
+
+      <form id="form">
+        <label>Name</label>
+        <input type="text" id="name" />
+        <small id="nameError"></small>
+        <br />
+
+        <label>Email</label>
+        <input type="text" id="email" />
+        <small id="emailError"></small>
+        <br />
+
+        <label>Phone</label>
+        <input type="text" id="phone" />
+        <small id="phoneError"></small>
+        <br />
+
+        <label>Password</label>
+        <div class="passwordBox">
+          <input type="password" id="password" />
+          <button type="button" id="togglePass">Show</button>
+        </div>
+
+        <div class="strength">
+          <div id="strengthBar"></div>
+        </div>
+
+        <small id="passwordError"></small>
+        <br />
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <script src="day7.js"></script>
+  </body>
+</html>
